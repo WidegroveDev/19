@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers: serves this folder as a static website
+  "name": "19",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}
